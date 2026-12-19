@@ -54,6 +54,7 @@ The raw dataset is not included in this repository.
 The report contains full details of the analysis, answers to the questions and business recommendations.
 
 Repository structure
+```text
 ecommerce-business-intelligence-analysis/
 ├── README.md
 ├── .gitignore
@@ -70,6 +71,7 @@ ecommerce-business-intelligence-analysis/
         ├── Top 10 Countries by Revenue.png
         ├── Top 10 Best-Selling Products by Quantity.png
         └── Top 10 Products by Revenue.png
+```
 
 Author
 Onyinyechi Sonia Bäckström
