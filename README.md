@@ -1,5 +1,5 @@
-# Business-Data-Analysis-
-E-commerce Business Intelligence Analysis
+# E-commerce Business Intelligence Analysis
+
 An end-to-end exploratory data analysis project using Python to investigate an online retail transaction dataset. The project examines data quality, prepares transaction records for analysis, measures sales performance, identifies leading products and markets, and explores customer behaviour through segmentation.
 Project focus: Turning raw e-commerce transaction data into clear business insights and actionable recommendations.
 
